@@ -26,7 +26,7 @@ def force_stop():
     show_credits()
     st.stop()
 
-GCP_PROJECT_ID = 'galvanic-ripsaw-477107-g1' 
+GCP_PROJECT_ID = 'project-1e4f9a50-fdb8-4e7d-938' 
 EE_INITIALIZED = False
 
 def one_time_setup():
