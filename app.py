@@ -121,11 +121,11 @@ with st.expander("Advanced Settings"):
     max_year = datetime.now().year
     jan_1 = pd.to_datetime(f"{max_year}/01/01", format="%Y/%m/%d")
     dec_31 = pd.to_datetime(f"{max_year}/12/31", format="%Y/%m/%d")
-    nov_15 = pd.to_datetime(f"{max_year}/11/15", format="%Y/%m/%d")
-    dec_15 = pd.to_datetime(f"{max_year}/12/15", format="%Y/%m/%d")
+    apr_20 = pd.to_datetime(f"{max_year}/04/20", format="%Y/%m/%d")
+    may_20 = pd.to_datetime(f"{max_year}/05/20", format="%Y/%m/%d")
     input_daterange = st.date_input(
         'Date Range (Ignore year. App will compute indices for this date range in each year starting from "Minimum Year" to "Maximum Year")',
-        (nov_15, dec_15),
+        (apr_20, may_20),
         jan_1,
         dec_31,
     )
